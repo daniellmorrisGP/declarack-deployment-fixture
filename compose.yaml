@@ -1,0 +1,7 @@
+services:
+  fixture:
+    image: declarack-lab-app:local
+    deploy:
+      placement:
+        constraints:
+          - node.role == worker
